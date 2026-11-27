@@ -1,0 +1,13 @@
+[package]
+name = "hfv-transport"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+hfv-proto = { workspace = true }
+windows = { workspace = true, features = [
+    "Win32_Foundation",
+    "Win32_Networking_WinSock",
+    "Win32_System_Hypervisor",
+] }
